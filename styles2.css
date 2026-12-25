@@ -1,0 +1,39 @@
+body {
+    font-size: 24px;
+}
+.red {
+    color: red;
+}
+.purple {
+    color: purple;
+}
+.blue {
+    color: blue;
+}
+.green {
+    color: green;
+}
+.bold {
+    font-weight: bold;
+}
+.xxsmall {
+    font-size: 12px;
+}
+.xsmall {
+    font-size: 16px;
+}
+.small {
+    font-size: 20px;
+}
+.medium {
+    font-size: 28px;
+}
+.large {
+    font-size: 32px;
+}
+.xlarge {
+    font-size: 42px;
+}
+.xxlarge {
+    font-size: 56px;
+}
